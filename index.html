@@ -359,4 +359,212 @@
 
 <section id="inquiry">
   <div class="wrap">
-    <div class="title rv"><div class="hand">tell us what
+    <div class="title rv"><div class="hand">tell us what you need</div><h2>Send an Inquiry</h2></div>
+    <p class="rv" style="text-align:center;max-width:560px;margin:-24px auto 40px">Fill in the little form below and we'll reply with a quote — fast, friendly and pocket-friendly.</p>
+
+    <form class="letter" id="inqForm" novalidate>
+      <div class="row2">
+        <div class="field">
+          <label for="iName">Your name <em>*</em></label>
+          <input id="iName" type="text" autocomplete="name" placeholder="e.g. Aarohi Sharma">
+          <div class="err">Please enter your name.</div>
+        </div>
+        <div class="field">
+          <label for="iPhone">WhatsApp / phone <em>*</em></label>
+          <input id="iPhone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number">
+          <div class="err">Please enter a valid 10-digit number.</div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="iEmail">Email (optional)</label>
+        <input id="iEmail" type="email" autocomplete="email" placeholder="you@example.com">
+        <div class="err">That email doesn't look right.</div>
+      </div>
+
+      <div class="row2">
+        <div class="field">
+          <label for="iService">What do you need? <em>*</em></label>
+          <select id="iService">
+            <option value="">— choose a service —</option>
+            <option value="PPT" data-price="6">PPT (Presentation)</option>
+            <option value="Excel / Word document" data-price="10">Excel / Word document</option>
+            <option value="Insta Inspo" data-price="15">Insta Inspo</option>
+            <option value="Card" data-price="9">Card</option>
+            <option value="Wallpaper" data-price="19">Wallpaper</option>
+            <option value="Something else" data-price="">Something else</option>
+          </select>
+          <div class="err">Please choose a service.</div>
+        </div>
+        <div class="field">
+          <label for="iDeadline">Needed by (optional)</label>
+          <input id="iDeadline" type="date">
+        </div>
+      </div>
+
+      <div class="quote" id="iQuote">Starting price: <b id="iPrice"></b> — final quote depends on details ✿</div>
+
+      <div class="field">
+        <label for="iDetails">Tell us the details <em>*</em></label>
+        <textarea id="iDetails" placeholder="Topic, number of slides/pages, colours or theme you like, any reference…"></textarea>
+        <div class="err">Please add a few details.</div>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="btn wa">
+          <svg width="20" height="20" viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.8 1.5 5.9 1.5 6.900 0 12.600-5.600 12.600-12.500S22.900 3 16 3zm5.900 15c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100c-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.300-.2-.3 0-.5.100-.7l.5-.6c.2-.2.200-.3.300-.5.100-.2.100-.4 0-.6-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.100-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.900 5.100.8.400 1.500.6 2 .8.8.3 1.600.2 2.200.1.700-.1 1.900-.8 2.200-1.500.3-.7.300-1.400.2-1.500-.1-.2-.3-.3-.6-.4z"/></svg>
+          Send on WhatsApp
+        </button>
+        <button type="button" class="btn alt" id="iMail">✉ Send by Email</button>
+      </div>
+      <p class="note">Your inquiry opens in WhatsApp or your email app, ready to send — nothing is stored on this website.</p>
+    </form>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-card rv">
+      <svg width="86" height="86"><use href="#logo"/></svg>
+      <h2>Write to us</h2>
+      <p class="hand" style="font-size:1.6rem;color:var(--rust)">we reply faster than a postman ✉</p>
+      <div class="rows">
+        <div>📧 <a href="mailto:saachigupta52@gmail.com">saachigupta52@gmail.com</a></div>
+        <div>📞 <a href="tel:+918830485853">+91 88304 85853</a></div>
+      </div>
+      <a class="btn wa-btn" target="_blank" rel="noopener" href="https://wa.me/918830485853?text=Hi%20Paper%20%26%20Pixel!%20I%27d%20like%20to%20place%20an%20order.">
+        <svg width="22" height="22" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.8 1.500 5.900 1.500 6.900 0 12.600-5.600 12.600-12.500S22.900 3 16 3zm0 22.800c-1.900 0-3.700-.5-5.300-1.500l-.4-.2-4.400 1.200 1.200-4.300-.3-.4c-1-1.600-1.500-3.400-1.500-5.200C5.300 9.700 10.100 5 16 5s10.700 4.700 10.700 10.500S21.900 25.800 16 25.800zm5.900-7.800c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100c-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.300-.2-.3 0-.5.100-.7l.5-.6c.2-.2.200-.3.300-.5.100-.2.100-.4 0-.6-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.100-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.900 5.100.8.400 1.500.6 2 .8.8.3 1.600.2 2.200.1.700-.1 1.900-.8 2.200-1.500.3-.7.300-1.400.2-1.500-.1-.2-.3-.3-.6-.4z"/></svg>
+        Chat on WhatsApp
+      </a>
+      <a class="btn alt" href="#inquiry" style="margin-left:0;margin-top:14px">✎ Send an Inquiry</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="hand">Made with paper, pixels &amp; a lot of chai ☕</div>
+  <div>© <span id="yr">2026</span> PAPER &amp; PIXEL · ALL RIGHTS RESERVED</div>
+</footer>
+
+<!-- Floating WhatsApp + welcome message -->
+<div class="wa-float">
+  <div class="popup" id="popup" role="dialog" aria-label="Chat message">
+    <button class="x" id="closePop" aria-label="Close">×</button>
+    <h4>Paper &amp; Pixel says hi! ✿</h4>
+    <p>Need a PPT, card, wallpaper or insta inspo? Message us on WhatsApp — prices start at just ₹6!</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/918830485853?text=Hi%20Paper%20%26%20Pixel!%20I%27d%20like%20to%20place%20an%20order.">Start chat →</a>
+  </div>
+  <a class="wa-fab" target="_blank" rel="noopener" aria-label="Open WhatsApp chat" href="https://wa.me/918830485853?text=Hi%20Paper%20%26%20Pixel!%20I%27d%20like%20to%20place%20an%20order.">
+    <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.400 8.600 3.400 15.500c0 2.300.6 4.400 1.700 6.300L3 29l7.400-2c1.800 1 3.800 1.500 5.900 1.500 6.900 0 12.600-5.600 12.600-12.500S22.900 3 16 3zm5.900 15c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100c-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.300-.2-.3 0-.5.100-.7l.5-.6c.2-.2.200-.3.300-.5.100-.2.100-.4 0-.6-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.100-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.900 5.100.8.400 1.500.6 2 .8.8.3 1.600.2 2.200.1.700-.1 1.900-.8 2.200-1.500.3-.7.300-1.400.2-1.500-.1-.2-.3-.3-.6-.4z"/></svg>
+  </a>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+  // Welcome message pops up after a short delay
+  const pop = document.getElementById('popup');
+  setTimeout(()=>pop.classList.add('show'), 2500);
+  document.getElementById('closePop').onclick = ()=>pop.classList.remove('show');
+  // re-nudge once more after a while if closed
+  setTimeout(()=>{ if(!pop.classList.contains('show')) pop.classList.add('show'); }, 30000);
+
+  // Scroll reveal
+  const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){e.target.classList.add('in'); io.unobserve(e.target);} }),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Copy site link button
+  const toastEl = document.getElementById('toast');
+  let toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=>toastEl.classList.remove('show'), 3500);
+  }
+
+  document.getElementById('copySiteLink').addEventListener('click', ()=>{
+    const shareUrl = window.location.href.startsWith('http') ? window.location.href : 'https://a123784.github.io/PAPER-AND-PIXEL/';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(shareUrl).then(()=>showToast('Website link copied! Share it safely with family & friends ✿'));
+    } else {
+      showToast('Link: ' + shareUrl);
+    }
+  });
+</script>
+
+<script>
+// Inquiry form -> WhatsApp / Email
+(function(){
+  var WA = "918830485853", MAIL = "saachigupta52@gmail.com";
+  var f = document.getElementById('inqForm');
+  var el = function(id){return document.getElementById(id)};
+  var toast = el('toast'), tt;
+
+  function show(msg){
+    toast.textContent = msg; toast.classList.add('show');
+    clearTimeout(tt); tt = setTimeout(function(){toast.classList.remove('show')}, 3500);
+  }
+
+  el('iService').addEventListener('change', function(){
+    var p = this.options[this.selectedIndex].getAttribute('data-price');
+    if(p){ el('iPrice').textContent = '₹' + p; el('iQuote').classList.add('show'); }
+    else el('iQuote').classList.remove('show');
+  });
+
+  var t = new Date();
+  el('iDeadline').min = t.getFullYear() + '-' + String(t.getMonth()+1).padStart(2,'0') + '-' + String(t.getDate()).padStart(2,'0');
+
+  function flag(node, bad){ node.classList.toggle('bad', bad); return !bad; }
+
+  function validate(){
+    var ok = true;
+    ok = flag(el('iName'), el('iName').value.trim().length < 2) && ok;
+    var digits = el('iPhone').value.replace(/\D/g,'').replace(/^(91|0)(?=\d{10}$)/,'');
+    ok = flag(el('iPhone'), !/^[6-9]\d{9}$/.test(digits)) && ok;
+    var em = el('iEmail').value.trim();
+    ok = flag(el('iEmail'), em !== '' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) && ok;
+    ok = flag(el('iService'), el('iService').value === '') && ok;
+    ok = flag(el('iDetails'), el('iDetails').value.trim().length < 5) && ok;
+    if(!ok){ var first = f.querySelector('.bad'); if(first) first.focus(); }
+    return ok;
+  }
+
+  function buildMessage(){
+    var lines = [
+      'Hi Paper & Pixel! I would like to make an inquiry.',
+      '',
+      'Name: ' + el('iName').value.trim(),
+      'Phone: ' + el('iPhone').value.trim()
+    ];
+    if(el('iEmail').value.trim()) lines.push('Email: ' + el('iEmail').value.trim());
+    lines.push('Service: ' + el('iService').value);
+    if(el('iDeadline').value) lines.push('Needed by: ' + el('iDeadline').value);
+    lines.push('', 'Details:', el('iDetails').value.trim());
+    return lines.join('\n');
+  }
+
+  ['iName','iPhone','iEmail','iService','iDetails'].forEach(function(id){
+    el(id).addEventListener('input', function(){ this.classList.remove('bad'); });
+  });
+
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!validate()) return;
+    window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(buildMessage()), '_blank', 'noopener');
+    show('Opening WhatsApp — just press send ✿');
+  });
+
+  el('iMail').addEventListener('click', function(){
+    if(!validate()) return;
+    var subject = 'Inquiry: ' + el('iService').value + ' — ' + el('iName').value.trim();
+    window.location.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(buildMessage());
+    show('Opening your email app ✉');
+  });
+})();
+</script>
+<script src="//code.tidio.co/ovxlnt0wfxk89irk2rwawvxazhfywfoj.js" async></script>
+</body>
+</html>
