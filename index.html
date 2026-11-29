@@ -296,6 +296,36 @@
       color: var(--muted);
     }
 
+    /* Contact & Chatbot Box */
+    .contact-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 24px;
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 28px;
+    }
+
+    .contact-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+
+    .contact-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+
+    .contact-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
     /* Safety & Studio Note */
     .safety-box {
       background: var(--paper);
@@ -303,7 +333,7 @@
       border-left: 4px solid var(--accent);
       border-radius: 12px;
       padding: 24px;
-      max-width: 780px;
+      max-width: 720px;
       margin: 0 auto;
     }
 
@@ -345,7 +375,7 @@
       <nav>
         <a href="#catalog">Catalog</a>
         <a href="#how-it-works">How to Order</a>
-        <a href="#studio-policy">Studio Policy</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
@@ -359,7 +389,7 @@
       </p>
       <div class="btn-group">
         <a href="#catalog" class="btn btn-primary">Explore Designs</a>
-        <button type="button" class="btn btn-outline" onclick="copySiteLink()">Share Website Link</button>
+        <a href="#contact" class="btn btn-outline">Contact Studio</a>
       </div>
     </div>
 
@@ -377,7 +407,7 @@
             <h3>Vintage &amp; Aesthetic PPTs</h3>
             <p>Clean slide decks for school projects, storytelling, and creative presentations with balanced typography.</p>
           </div>
-          <a href="#how-it-works" class="btn btn-outline">Request Design</a>
+          <a href="#contact" class="btn btn-outline">Order via Email / Chat</a>
         </article>
 
         <article class="ticket">
@@ -389,7 +419,7 @@
             <h3>Custom Cards &amp; Journals</h3>
             <p>Warm greeting cards, thank-you notes, and scrapbook journal pages ready to print or share digitally.</p>
           </div>
-          <a href="#how-it-works" class="btn btn-outline">Request Design</a>
+          <a href="#contact" class="btn btn-outline">Order via Email / Chat</a>
         </article>
 
         <article class="ticket">
@@ -401,7 +431,7 @@
             <h3>Word &amp; Excel Templates</h3>
             <p>Structured planners, trackers, checklists, and formatted document layouts for everyday productivity.</p>
           </div>
-          <a href="#how-it-works" class="btn btn-outline">Request Design</a>
+          <a href="#contact" class="btn btn-outline">Order via Email / Chat</a>
         </article>
 
         <article class="ticket">
@@ -413,7 +443,7 @@
             <h3>Instagram Inspos</h3>
             <p>Aesthetic story frames, highlight covers, and cohesive post layouts designed for visual feeds.</p>
           </div>
-          <a href="#how-it-works" class="btn btn-outline">Request Design</a>
+          <a href="#contact" class="btn btn-outline">Order via Email / Chat</a>
         </article>
 
         <article class="ticket">
@@ -425,7 +455,7 @@
             <h3>Ultra HD &amp; 4K Wallpapers</h3>
             <p>Crisp, minimalist, and vintage-toned wallpapers crafted for desktop and mobile screens.</p>
           </div>
-          <a href="#how-it-works" class="btn btn-outline">Request Design</a>
+          <a href="#contact" class="btn btn-outline">Order via Email / Chat</a>
         </article>
       </div>
     </section>
@@ -442,8 +472,8 @@
         </div>
         <div class="step-card">
           <div class="step-num">02</div>
-          <h3>Share Design Details</h3>
-          <p>Share only project requirements (topic, text, colors, size) through our official studio contact channel.</p>
+          <h3>Send Inquiry (Email or Chat)</h3>
+          <p>Use the studio email button below or open the live chat widget in the bottom corner.</p>
         </div>
         <div class="step-card">
           <div class="step-num">03</div>
@@ -451,15 +481,59 @@
           <p>Once confirmed with parent/guardian approval, your final digital file is delivered ready to use.</p>
         </div>
       </div>
-    </section>
+<section id="contact">
+      <div class="contact-card">
+        <h3>Get in Touch &amp; Request a Design</h3>
+        <p>
+          Have a custom design idea? Send an email to our parent-supervised studio inbox or use the live chat bubble in the bottom corner.
+        </p>
+        <div class="contact-actions">
+          <a href="mailto:saachigupta52@gmail.com?subject=Paper%20%26%20Pixel%20Design%20Order" class="btn btn-primary">
+            ✉️ Email Studio (Parent-Supervised)
+          </a>
+          <button type="button" class="btn btn-outline" onclick="openStudioChat()">
+            💬 Open Live Chat
+          </button>
+          <button type="button" class="btn btn-outline" onclick="copySiteLink()">
+            🔗 Share Website Link
+          </button>
+        </div>
+      </div>
 
-    <section id="studio-policy">
       <div class="safety-box">
         <h3>Youth Creator &amp; Safety Policy</h3>
         <ul>
-          <li><strong>Parent-Supervised Studio:</strong> Paper &amp; Pixel is run by a young digital creator with parent/guardian supervision for all order approvals and payments.</li>
-          <li><strong>Digital-Only Delivery:</strong> All items are digital files (PPT, DOCX, XLSX, PNG/PDF). No physical shipping is involved.</li>
-          <li><strong>Privacy First:</strong> Customers are requested to share only design specifications—never personal passwords or sensitive details.</li>
+          <li><strong>Parent-Supervised Studio:</strong> Paper &amp; Pixel is run by a young digital creator with parent/guardian supervision for all emails, chat replies, and order approvals.</li>
+          <li><strong>Digital-Only Delivery:</strong> All items are digital files (PPT, DOCX, XLSX, PNG/PDF). No physical shipping or personal address sharing is involved.</li>
+          <li><strong>Privacy First:</strong> Please share only design requirements (topic, colors, text)—never personal passwords or sensitive information.</li>
+        </ul>
+      </div>
+    </section>
+      <div class="contact-card">
+        <h3>Get in Touch &amp; Request a Design</h3>
+        <p>
+          Have a custom design idea? Send an email to our parent-supervised studio inbox or use the live chat bubble in the bottom corner.
+        </p>
+        <div class="contact-actions">
+          <!-- REPLACE your-parent-email@example.com with your parent-approved studio email -->
+          <a href="mailto:your-parent-email@example.com?subject=Paper%20%26%20Pixel%20Design%20Order" class="btn btn-primary">
+            ✉️ Email Studio (Parent-Supervised)
+          </a>
+          <button type="button" class="btn btn-outline" onclick="openStudioChat()">
+            💬 Open Live Chat
+          </button>
+          <button type="button" class="btn btn-outline" onclick="copySiteLink()">
+            🔗 Share Website Link
+          </button>
+        </div>
+      </div>
+
+      <div class="safety-box">
+        <h3>Youth Creator &amp; Safety Policy</h3>
+        <ul>
+          <li><strong>Parent-Supervised Studio:</strong> Paper &amp; Pixel is run by a young digital creator with parent/guardian supervision for all emails, chat replies, and order approvals.</li>
+          <li><strong>Digital-Only Delivery:</strong> All items are digital files (PPT, DOCX, XLSX, PNG/PDF). No physical shipping or personal address sharing is involved.</li>
+          <li><strong>Privacy First:</strong> Please share only design requirements (topic, colors, text)—never personal passwords or sensitive information.</li>
         </ul>
       </div>
     </section>
@@ -480,7 +554,18 @@
         prompt("Copy this website link:", url);
       }
     }
+
+    function openStudioChat() {
+      if (window.tidioChatApi) {
+        window.tidioChatApi.open();
+      } else {
+        alert("Live chat widget is loading—please click the chat icon in the bottom corner, or use the Email Studio button.");
+      }
+    }
   </script>
+
+  <!-- CHATBOT SCRIPT: Paste your Tidio script line right below before </body> -->
+  <!-- Example: <script src="//code.tidio.co/YOUR_UNIQUE_KEY.js" async></script> -->
 
 </body>
 </html>
