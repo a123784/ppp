@@ -2,91 +2,485 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- SEO: title (brand first, ~54 characters) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary SEO Tags -->
   <title>Paper &amp; Pixel — PPTs, Docs, Cards &amp; Wallpapers from ₹6</title>
-
-  <!-- SEO: meta description (~140 characters) -->
   <meta name="description" content="Paper &amp; Pixel: vintage-style PPTs from ₹6, Excel &amp; Word docs from ₹10, Insta inspos from ₹15, cards from ₹9 and ultra HD wallpapers from ₹19.">
-  <meta name="keywords" content="Paper & Pixel, Paper and Pixel, vintage PPT templates, Excel templates, Word docs, Instagram inspiration, custom cards, ultra HD wallpapers">
-
-  <!-- SEO: canonical URL -->
+  <meta name="keywords" content="Paper & Pixel, Paper and Pixel, vintage PPT templates, Excel templates, Word docs, Instagram inspiration, custom cards, scrapbook journals, ultra HD wallpapers">
   <link rel="canonical" href="https://a123784.github.io/ppp/">
 
-  <!-- Open Graph (social media + Google site name) -->
+  <!-- Open Graph / Social Preview Tags -->
   <meta property="og:site_name" content="Paper &amp; Pixel">
   <meta property="og:title" content="Paper &amp; Pixel — PPTs, Docs, Cards &amp; Wallpapers from ₹6">
   <meta property="og:description" content="Vintage-style PPTs, Excel &amp; Word docs, Insta inspos, cards and ultra HD wallpapers. Prices start at just ₹6.">
   <meta property="og:url" content="https://a123784.github.io/ppp/">
   <meta property="og:type" content="website">
 
-  <!-- Google site name: WebSite schema (JSON-LD) -->
+  <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Paper & Pixel",
     "alternateName": ["Paper and Pixel", "PaperAndPixel"],
-    "url": "https://a123784.github.io/ppp/"
+    "url": "https://a123784.github.io/ppp/",
+    "description": "Creative digital templates, vintage PPTs, Word and Excel docs, custom cards, scrapbook journals, and 4K wallpapers."
   }
   </script>
-  section{padding:80px 0;position:relative}
-  .hand{font-family:'Caveat',cursive}
-  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
-  /* NAV */
-  header{position:sticky;top:0;z-index:50;background:rgba(241,228,200,.92);backdrop-filter:blur(6px);border-bottom:3px double var(--sepia)}
-  nav{display:flex;align-items:center;justify-content:space-between;padding:10px 22px;max-width:1180px;margin:0 auto}
-  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-  .brand b{font-family:'Playfair Display',serif;font-size:1.5rem;letter-spacing:1px}
-  .brand b i{color:var(--rust);font-style:italic}
-  nav ul{display:flex;gap:20px;list-style:none}
-  nav ul a{text-decoration:none;font-size:.92rem;border-bottom:2px dashed transparent;padding-bottom:2px}
-  nav ul a:hover{border-color:var(--rust);color:var(--rust)}
-  @media(max-width:820px){nav ul{display:none}}
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  /* HERO */
-  .hero{padding:70px 0 90px}
-  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
-  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
-  .est{display:inline-block;border:2px solid var(--rust);color:var(--rust);padding:4px 14px;transform:rotate(-3deg);letter-spacing:3px;font-size:.8rem;margin-bottom:18px}
-  .hero h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.05;font-weight:800}
-  .hero h1 span{color:var(--rust);font-style:italic}
-  .hero p{margin:20px 0 28px;font-size:1.1rem;max-width:520px}
-  .btn-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-  .btn{display:inline-block;padding:13px 24px;background:var(--ink);color:var(--cream);text-decoration:none;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--rust);transition:.2s;cursor:pointer;font-family:inherit;font-size:1rem}
-  .btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--rust)}
-  .btn.alt{background:transparent;color:var(--ink)}
-  .btn.share{background:var(--cream);color:var(--ink);border-color:var(--sepia);box-shadow:5px 5px 0 var(--teal)}
-  .btn.share:hover{box-shadow:2px 2px 0 var(--teal)}
-  .hero-photos{position:relative;height:460px}
-  .polaroid{position:absolute;background:#fffdf6;padding:12px 12px 46px;box-shadow:0 14px 30px rgba(60,35,10,.35);transition:.3s}
-  .polaroid img{display:block;width:100%;height:100%;object-fit:cover;filter:sepia(.55) contrast(1.05) saturate(.9)}
-  .polaroid figcaption{position:absolute;bottom:10px;left:0;right:0;text-align:center;font-family:'Caveat',cursive;font-size:1.4rem}
-  .polaroid:hover{transform:rotate(0) scale(1.06)!important;z-index:20}
-  .tape{position:absolute;width:95px;height:28px;background:rgba(214,163,58,.65);top:-12px;left:50%;margin-left:-47px;transform:rotate(-4deg);box-shadow:0 1px 3px rgba(0,0,0,.2);
-    background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.25) 0 6px,transparent 6px 12px)}
-  .p1{width:250px;height:300px;top:0;left:0;transform:rotate(-7deg)}
-  .p2{width:240px;height:290px;top:70px;right:0;transform:rotate(6deg);z-index:2}
-  .p3{width:220px;height:260px;bottom:0;left:90px;transform:rotate(-2deg);z-index:3}
-  .p1 img,.p2 img,.p3 img{height:calc(100% - 0px)}
+  <style>
+    :root {
+      --bg: #faf6f0;
+      --paper: #fffdf9;
+      --ink: #2c241e;
+      --muted: #6e6156;
+      --accent: #b85c38;
+      --accent-dark: #944425;
+      --border: #e5dacb;
+      --tag-bg: #f2e8da;
+    }
 
-  /* TICKER */
-  .ticker{background:var(--ink);color:var(--paper);overflow:hidden;white-space:nowrap;padding:10px 0;border-block:4px double var(--mustard)}
-  .ticker div{display:inline-block;animation:slide 28s linear infinite;letter-spacing:3px;font-size:.9rem}
-  @keyframes slide{to{transform:translateX(-50%)}}
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-  /* TITLES */
-  .title{text-align:center;margin-bottom:50px}
-  .title h2{font-size:clamp(2rem,4vw,3rem)}
-  .title .hand{font-size:1.7rem;color:var(--rust)}
-  .title::after{content:"✦ ✦ ✦";display:block;color:var(--sepia);margin-top:8px;letter-spacing:10px}
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
 
-  /* PRICES */
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:30px}
-  .ticket{position:relative;background:var(--cream);padding:28px 22px 24px;text-align:center;border:2px dashed var(--sepia);box-shadow:6px 6px 0 rgba(122,82,48,.35);transition:.25s}
-  .ticket:nth-child(odd){transform:rotate(-1.2deg)}.ticket:nth-child(even){transform:rotate(1.2deg)}
-  .ticket:hover{transform:rotate(0) translateY(-8px)}
-  .ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:22px;height:22px;border-radius:50%;background:var(--paper);border:2px dashed var(--sepia);margin-top:-11px}
-  .ticket::before{left:-13px}.ticket::after{right:-13px}
-  .ticket .icon
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 246, 240, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.3px;
+    }
+
+    .brand span {
+      color: var(--accent);
+      font-style: italic;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    /* Ticker */
+    .ticker {
+      background: var(--ink);
+      color: #faf6f0;
+      font-size: 0.85rem;
+      padding: 8px 16px;
+      text-align: center;
+      letter-spacing: 0.3px;
+    }
+
+    /* Hero */
+    .hero {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 64px 20px 48px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--tag-bg);
+      color: var(--accent-dark);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.1rem, 4.5vw, 3.2rem);
+      line-height: 1.18;
+      margin-bottom: 16px;
+      color: var(--ink);
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: 0.2s ease;
+      border: 1px solid var(--accent);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-dark);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--accent);
+    }
+
+    .btn-outline:hover {
+      background: var(--tag-bg);
+    }
+
+    /* Sections */
+    section {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 56px 20px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.9rem;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .section-sub {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 36px;
+      font-size: 0.96rem;
+    }
+
+    /* Catalog Tickets */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .ticket {
+      background: var(--paper);
+      border: 1.5px dashed var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 4px 14px rgba(44, 36, 30, 0.04);
+    }
+
+    .ticket-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .ticket-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: var(--tag-bg);
+      color: var(--accent-dark);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .price {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .ticket h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .ticket p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    /* How it works */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .step-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+    }
+
+    .step-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .step-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+
+    .step-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Safety & Studio Note */
+    .safety-box {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 24px;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .safety-box h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .safety-box ul {
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .safety-box li {
+      margin-bottom: 8px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ticker">
+    ✨ Digital Designs, Vintage PPTs, Custom Cards &amp; 4K Wallpapers — Starting at just ₹6 ✨
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="https://a123784.github.io/ppp/" class="brand">Paper <span>&amp;</span> Pixel</a>
+      <nav>
+        <a href="#catalog">Catalog</a>
+        <a href="#how-it-works">How to Order</a>
+        <a href="#studio-policy">Studio Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <span class="badge">Digital Stationery &amp; Creative Studio</span>
+      <h1>Thoughtfully Crafted Digital Templates &amp; Aesthetic Designs</h1>
+      <p>
+        Explore vintage-inspired presentations, neat Word &amp; Excel layouts, printable cards, scrapbook journals, and ultra HD wallpapers made for students, creators, and everyday organizers.
+      </p>
+      <div class="btn-group">
+        <a href="#catalog" class="btn btn-primary">Explore Designs</a>
+        <button type="button" class="btn btn-outline" onclick="copySiteLink()">Share Website Link</button>
+      </div>
+    </div>
+
+    <section id="catalog">
+      <h2 class="section-title">Design Catalog</h2>
+      <p class="section-sub">Clean, customizable digital files tailored to your style and theme.</p>
+
+      <div class="grid">
+        <article class="ticket">
+          <div>
+            <div class="ticket-top">
+              <span class="ticket-tag">Presentations</span>
+              <span class="price">From ₹6</span>
+            </div>
+            <h3>Vintage &amp; Aesthetic PPTs</h3>
+            <p>Clean slide decks for school projects, storytelling, and creative presentations with balanced typography.</p>
+          </div>
+          <a href="#how-it-works" class="btn btn-outline">Request Design</a>
+        </article>
+
+        <article class="ticket">
+          <div>
+            <div class="ticket-top">
+              <span class="ticket-tag">Printable</span>
+              <span class="price">From ₹9</span>
+            </div>
+            <h3>Custom Cards &amp; Journals</h3>
+            <p>Warm greeting cards, thank-you notes, and scrapbook journal pages ready to print or share digitally.</p>
+          </div>
+          <a href="#how-it-works" class="btn btn-outline">Request Design</a>
+        </article>
+
+        <article class="ticket">
+          <div>
+            <div class="ticket-top">
+              <span class="ticket-tag">Documents</span>
+              <span class="price">From ₹10</span>
+            </div>
+            <h3>Word &amp; Excel Templates</h3>
+            <p>Structured planners, trackers, checklists, and formatted document layouts for everyday productivity.</p>
+          </div>
+          <a href="#how-it-works" class="btn btn-outline">Request Design</a>
+        </article>
+
+        <article class="ticket">
+          <div>
+            <div class="ticket-top">
+              <span class="ticket-tag">Social Media</span>
+              <span class="price">From ₹15</span>
+            </div>
+            <h3>Instagram Inspos</h3>
+            <p>Aesthetic story frames, highlight covers, and cohesive post layouts designed for visual feeds.</p>
+          </div>
+          <a href="#how-it-works" class="btn btn-outline">Request Design</a>
+        </article>
+
+        <article class="ticket">
+          <div>
+            <div class="ticket-top">
+              <span class="ticket-tag">Wallpapers</span>
+              <span class="price">From ₹19</span>
+            </div>
+            <h3>Ultra HD &amp; 4K Wallpapers</h3>
+            <p>Crisp, minimalist, and vintage-toned wallpapers crafted for desktop and mobile screens.</p>
+          </div>
+          <a href="#how-it-works" class="btn btn-outline">Request Design</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="how-it-works">
+      <h2 class="section-title">How It Works</h2>
+      <p class="section-sub">Simple, safe, and clear steps from idea to digital delivery.</p>
+
+      <div class="steps">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h3>Pick a Category</h3>
+          <p>Choose the template type, color theme, and style you want from the catalog above.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h3>Share Design Details</h3>
+          <p>Share only project requirements (topic, text, colors, size) through our official studio contact channel.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h3>Preview &amp; Delivery</h3>
+          <p>Once confirmed with parent/guardian approval, your final digital file is delivered ready to use.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="studio-policy">
+      <div class="safety-box">
+        <h3>Youth Creator &amp; Safety Policy</h3>
+        <ul>
+          <li><strong>Parent-Supervised Studio:</strong> Paper &amp; Pixel is run by a young digital creator with parent/guardian supervision for all order approvals and payments.</li>
+          <li><strong>Digital-Only Delivery:</strong> All items are digital files (PPT, DOCX, XLSX, PNG/PDF). No physical shipping is involved.</li>
+          <li><strong>Privacy First:</strong> Customers are requested to share only design specifications—never personal passwords or sensitive details.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Paper &amp; Pixel &bull; Digital Templates, Cards &amp; Wallpapers</p>
+  </footer>
+
+  <script>
+    function copySiteLink() {
+      const url = "https://a123784.github.io/ppp/";
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(url).then(() => {
+          alert("Website link copied: " + url);
+        });
+      } else {
+        prompt("Copy this website link:", url);
+      }
+    }
+  </script>
+
+</body>
+</html>
