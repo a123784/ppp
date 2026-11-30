@@ -532,6 +532,17 @@ footer .hand{font-size:1.5rem;color:var(--mustard)}
 // Inquiry form -> WhatsApp / Email
 (function(){
   var MAIL = "saachigupta52@gmail.com";
+  // Google Apps Script web app that stores inquiries + feedback (Google Sheet)
+  var SHEET_URL = "https://script.google.com/macros/s/AKfycbxdL1hYkcoUdxuvK9PImnRrYwavOLWS6a_SqoseqFrWnNcqZiePw0U1naYz7NDWVlWU/exec";
+  window.ppLast = null;
+  window.ppSheet = function(data){
+    if(!SHEET_URL) return false;
+    try{
+      data.time = new Date().toISOString(); data.page = location.href;
+      fetch(SHEET_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(data)});
+      return true;
+    }catch(err){ return false; }
+  };
   // sends text into the Tidio live chat; returns false if the chat is not available
   window.ppChat = function(text, visitor, quiet){
     var api = window.tidioChatApi;
@@ -591,10 +602,16 @@ footer .hand{font-size:1.5rem;color:var(--mustard)}
     el(id).addEventListener('input', function(){ this.classList.remove('bad'); });
   });
 
+  function logInquiry(v){
+    window.ppLast = v;
+    window.ppSheet({type:'inquiry', name:v.name, phone:v.phone, email:v.email, service:el('iService').value, itemType:el('iService').value, deadline:el('iDeadline').value, details:el('iDetails').value.trim(), requirements:el('iDetails').value.trim()});
+  }
+
   f.addEventListener('submit', function(e){
     e.preventDefault();
     if(!validate()) return;
     var visitor = {name: el('iName').value.trim(), email: el('iEmail').value.trim(), phone: el('iPhone').value.trim()};
+    logInquiry(visitor);
     if(window.ppChat(buildMessage(), visitor)){ show('Your inquiry is in our live chat ✿'); }
     else { var subject = 'Inquiry: ' + el('iService').value + ' — ' + el('iName').value.trim();
       window.location.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(buildMessage());
@@ -604,6 +621,7 @@ footer .hand{font-size:1.5rem;color:var(--mustard)}
 
   el('iMail').addEventListener('click', function(){
     if(!validate()) return;
+    logInquiry({name: el('iName').value.trim(), email: el('iEmail').value.trim(), phone: el('iPhone').value.trim()});
     var subject = 'Inquiry: ' + el('iService').value + ' — ' + el('iName').value.trim();
     window.location.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(buildMessage());
     show('Opening your email app ✉'); if(window.ppFeedback) window.ppFeedback();
@@ -747,7 +765,10 @@ footer .hand{font-size:1.5rem;color:var(--mustard)}
     if(!rating){ $("stars").style.outline = "2px solid #b3261e"; return; }
     $("stars").style.outline = "";
     var fb = {type:"feedback", ref:ref, rating:rating, comments:$("fbText").value.trim()};
-    if(FORMSPREE_ID){
+    var L = window.ppLast || {};
+    var sent = window.ppSheet({type:"feedback", ref:ref, rating:rating, comments:fb.comments, name:L.name||"", phone:L.phone||""});
+    if(sent){ /* saved to the Google Sheet */ }
+    else if(FORMSPREE_ID){
       try{ fetch("https://formspree.io/f/"+FORMSPREE_ID,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(fb)}); }catch(err){}
     } else {
       var msg = "Feedback for inquiry "+ref+"\nRating: "+"★".repeat(rating)+" ("+rating+"/5)"+(fb.comments?"\nComment: "+fb.comments:"");
